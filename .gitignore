@@ -1,0 +1,14 @@
+# --- Obsidian volatile UI state (changes constantly, causes merge conflicts) ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+
+# --- Obsidian trash ---
+.trash/
+
+# Note: the rest of .obsidian/ (plugins, appearance, hotkeys, graph settings)
+# IS tracked on purpose so your setup follows the repo to other machines.
